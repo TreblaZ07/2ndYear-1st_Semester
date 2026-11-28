@@ -18,9 +18,3 @@ button {
   border-radius: 13px;
   font-size: 24px;
 }
-audio {
-    position: fixed;
-    bottom: 20px;  /* Distance from the bottom edge */
-    right: 20px;   /* Distance from the right edge */
-    z-index: 1000; /* Keeps it above other elements */
-}

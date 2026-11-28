@@ -1,19 +1,25 @@
 body {
-  font-family: sans-serif;
+  font-family: roboto, sans-serif;
   margin: 0 auto;
   padding: 16px;
   background-color: #ddf5ea;
 }
 h1 {
+  font-family: roboto, sans-serif;
   color: #4b2a8c;
+  margin-bottom: 12px;
 }
 img {
   width: 100px;
   border-radius: 50%;
   margin-bottom: 12px;
+  float: left;
+  margin-top: 12px;
+  margin-bottom: 12px;
+  margin-right: 40px;
 }
 p, li {
-  font-family: sans-serif;
+  font-family: roboto, sans-serif;
   color: #4b2a8c;
   font-size: 16px;
 }
