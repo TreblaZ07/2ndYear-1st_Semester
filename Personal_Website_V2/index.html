@@ -5,22 +5,38 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>My Personal Website</title>
         <link rel="stylesheet" href="index-style.css">
-        <link href="https://fonts.google.com/share?selection.family=Roboto:ital,wght@0,100..900;1,100..900" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     </head>
     <body>
-        <h1>Welcome to My Personal Website</h1>
-        <hr size="5" color="#ffa62b">
-        <img src="me.jpg" alt="Profile Picture" title="Hello! This is me!">
-        <p align="left">
-            This is a simple personal website created using HTML and CSS.
-        </p>
-            <ul>
-                <li id="sq1">Nicknames: Treb/Hanz</li>
-                <li id="sq2">Interests: Programming, Gaming, Music</li>
-                <li id="sq3">Age: 19</li>
-                <ul type="square">
+        <header class="container">
+            <h1>Welcome to My Website!</h1>
+        </header>
+
+        <main class="content">
+            <section class="profile">
+                <img src="me.jpg" alt="Profile Picture" title="Hello! This is me!">
+                <dl class="info">
+                    <dt>Name:</dt>
+                    <dd>Villanueva, Hanz Albert A.</dd>
+                    <dt>Age:</dt>
+                    <dd>19 years old</dd>
+                    <dt>Nickname:</dt>
+                    <dd>Treb/Hanz</dd>
+                </dl>
+            </section>
+
+            <section class="about">
+                <h2>About:</h2>
+                <p>
+                    This is a simple personal website created using HTML, CSS, and JavaScript.<br>
+                    It is where I try and learn how to make a simple website by learning the syntaxes for HTML, CSS, and JavaScript.<br>
+                    I am also learning how to use GitHub to host my website.
+                </p>
+                <ul>
+                    <li id="sq2">Interests: Programming, Gaming, Music</li>
                     <li id="cl1">Skills: CPP, HTML, CSS, Python</li>
                 </ul>
-            </ul>
+            </section>
+        </main>
     </body>
 </html>

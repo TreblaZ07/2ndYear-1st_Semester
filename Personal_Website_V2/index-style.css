@@ -1,25 +1,102 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
-  font-family: roboto, sans-serif;
-  margin: 0 auto;
-  padding: 16px;
+  margin: 0;
+  font-family: "Roboto", trebuchet, sans-serif;
+  font-weight: 700;
   background-color: #ddf5ea;
+  color: #4b2a8c;
 }
+
+/* Orange header bar */
+.container {
+  width: 100%;
+  padding: 12px 30px;
+  background-color: #ffa62b;
+  position: sticky;
+  top: 0;
+}
+
 h1 {
-  font-family: roboto, sans-serif;
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 2.5rem;
+  text-transform: uppercase;
   color: #4b2a8c;
-  margin-bottom: 12px;
 }
-img {
-  width: 100px;
+
+/* Page content */
+.content {
+  padding: 20px 30px;
+}
+
+/* Photo + name/age/nickname side by side */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.profile img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
   border-radius: 50%;
-  margin-bottom: 12px;
-  float: left;
-  margin-top: 12px;
-  margin-bottom: 12px;
-  margin-right: 40px;
+  flex-shrink: 0;
 }
-p, li {
-  font-family: roboto, sans-serif;
+
+.info {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 12px;
+  row-gap: 4px;
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+.info dt,
+.info dd {
+  margin: 0;
+}
+
+/* About section */
+.about h2 {
+  margin: 16px 0 8px;
+  font-family: "Roboto", sans-serif;
+  font-size: 1.75rem;
+  font-weight: 700;
   color: #4b2a8c;
-  font-size: 16px;
+}
+
+p, li {
+  font-family: "Roboto", trebuchet, sans-serif;
+  color: #4b2a8c;
+  font-size: 1.25rem;
+}
+
+.about p {
+  margin: 0 0 12px;
+}
+
+.about ul {
+  margin: 0;
+  padding-left: 24px;
+  list-style-type: square;
+}
+
+/* Stack the photo above the info on small screens */
+@media (max-width: 600px) {
+  .profile {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  h1 {
+    font-size: 1.75rem;
+  }
+  .info {
+    font-size: 1.25rem;
+  }
 }
