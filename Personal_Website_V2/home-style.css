@@ -1,0 +1,26 @@
+body {
+  font-family: sans-serif;
+  margin: 0 auto;
+  padding: 16px;
+  background-color: #ddf5ea;
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center; /* Centers vertically */
+  min-height: 100vh; /* Makes the body take up the full height of the screen */
+  margin: 0;
+}
+button {
+  background-color: #ffa62b;
+  color: #4b2a8c;
+  width: 300px;
+  height: 75px;
+  align-items: center;
+  border-radius: 13px;
+  font-size: 24px;
+}
+audio {
+    position: fixed;
+    bottom: 20px;  /* Distance from the bottom edge */
+    right: 20px;   /* Distance from the right edge */
+    z-index: 1000; /* Keeps it above other elements */
+}
