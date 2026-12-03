@@ -18,4 +18,4 @@ while True:
         count += 1
         continue
 
-print(f"Attempted this many times: {count}")
+print(f"Attempted this many times: {count}\n\n")
