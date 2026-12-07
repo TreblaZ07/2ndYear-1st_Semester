@@ -57,5 +57,6 @@
   "C_Cpp_Runner.useLinkTimeOptimization": false,
   "C_Cpp_Runner.msvcSecureNoWarnings": false,
   "C_Cpp.default.compilerPath": "C:/dev/mingw64/bin/gcc.exe",
-  "liveServer.settings.multiRootWorkspaceName": "2ndYear-1st_Semester"
+  "liveServer.settings.multiRootWorkspaceName": "2ndYear-1st_Semester",
+  "python-envs.defaultEnvManager": "ms-python.python:system"
 }
