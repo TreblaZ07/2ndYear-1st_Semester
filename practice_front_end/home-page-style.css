@@ -3,6 +3,8 @@ body {
   background-color: #ffffff;
 }
 
+/* This is where the header is designed */
+
 .top {
   display: flex;
   background-color: #1f1f1fdc;
@@ -75,4 +77,12 @@ body {
 .nav .nav-links a:hover {
   background-color: #c0c0c0;
   color: #000000;
+}
+
+/* This is where the main content starts */
+
+main {
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-bottom: 8px;
 }
